@@ -4,7 +4,7 @@ arr = [4, 9, 1, 7]
 
 maxi = arr[0]
 mini = arr[0]
-sum = 0
+total = 0
 
 for i in arr:
 
@@ -14,9 +14,9 @@ for i in arr:
     if(i < mini):
         mini = i
 
-    sum += i 
+    total += i 
 
 print(maxi)
 print(mini)
-avg = sum/len(arr)
+avg = total/len(arr)
 print(avg)
