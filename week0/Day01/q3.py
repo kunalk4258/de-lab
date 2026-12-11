@@ -8,10 +8,10 @@ total = 0
 
 for i in arr:
 
-    if(i > maxi):
+    if(i > maxi):  # noqa: PLR1730
         maxi = i
 
-    if(i < mini):
+    if(i < mini):  # noqa: PLR1730
         mini = i
 
     total += i 
